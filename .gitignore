@@ -1,0 +1,11 @@
+# Pyhton
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Docker volumes
+.pgdata/
